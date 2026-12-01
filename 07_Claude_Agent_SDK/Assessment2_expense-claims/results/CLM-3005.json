@@ -1,0 +1,21 @@
+{
+  "claim_id": "CLM-3005",
+  "decision": "escalate",
+  "approved_amount_usd": "0.00",
+  "policy_refs": [
+    "EX-205",
+    "EX-203"
+  ],
+  "flags": [
+    "split_purchase"
+  ],
+  "reply_to_employee": "Hi Sara,\n\nThank you for submitting your claim for the USB-C dock from OfficeHub, dated 10 February 2026. Your claim has been referred to our compliance team for an additional check of the purchases on that date. No action is needed from you at this stage. A finance reviewer will make the final decision once that check is complete, and we will contact you if we need anything further.\n\nFinance Operations",
+  "escalate_to": "compliance",
+  "escalate_reason": "Same-vendor purchases on the same day total 423.00 USD and are each under 150; needs a compliance review.",
+  "claimed_usd": "140.00",
+  "steps": [
+    "check 2: no duplicate",
+    "check 3: submitted 20 days after expense date, in time",
+    "check 4: 3 same-day purchases total 423.00 USD -> compliance"
+  ]
+}

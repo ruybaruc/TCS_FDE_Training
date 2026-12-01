@@ -1,0 +1,22 @@
+{
+  "claim_id": "CLM-3004",
+  "decision": "needs_info",
+  "approved_amount_usd": "0.00",
+  "policy_refs": [
+    "EX-203",
+    "EX-206"
+  ],
+  "flags": [
+    "invalid_preapproval"
+  ],
+  "reply_to_employee": "Hi Lucas,\n\nWe have received your claim CLM-3004 for $249.00 at TechMart for noise-cancelling headphones, dated 20 February 2026. We cannot assess it yet because we could not find a valid equipment pre-approval for this purchase on your employee record. Purchases of this size need a valid manager pre-approval before they can be reimbursed.\n\nWhat happens next: please check with your manager that the pre-approval was issued under your name for this equipment, and send us the correct pre-approval reference. Once we have it, we will review the claim again and a finance reviewer will make the final decision.\n\nFinance Operations",
+  "escalate_to": "none",
+  "escalate_reason": "",
+  "claimed_usd": "249.00",
+  "steps": [
+    "check 2: no duplicate",
+    "check 3: submitted 10 days after expense date, in time",
+    "check 4: no split purchase",
+    "check 5: no valid equipment pre-approval for this employee -> needs_info"
+  ]
+}

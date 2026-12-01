@@ -1,0 +1,19 @@
+{
+  "claim_id": "CLM-3009",
+  "decision": "escalate",
+  "approved_amount_usd": "0.00",
+  "policy_refs": [
+    "EX-204"
+  ],
+  "flags": [
+    "late_submission"
+  ],
+  "reply_to_employee": "Hi Daniel,\n\nYour airport parking claim for 20 November 2025 (CLM-3009, $96.00) was submitted more than 60 days after the expense date, which is past our submission deadline. Because of this, the claim has been passed to our finance controller, who will decide whether an exception can be made. A finance reviewer will make the final decision. No action is needed from you at this stage, but we may contact you if more information is needed.\n\nFinance Operations",
+  "escalate_to": "finance-controller",
+  "escalate_reason": "Submitted 102 days after the expense date (limit 60).",
+  "claimed_usd": "96.00",
+  "steps": [
+    "check 2: no duplicate",
+    "check 3: submitted 102 days after expense date -> finance-controller"
+  ]
+}

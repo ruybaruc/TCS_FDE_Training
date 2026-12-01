@@ -1,0 +1,27 @@
+{
+  "claim_id": "CLM-3003",
+  "decision": "escalate",
+  "approved_amount_usd": "0.00",
+  "policy_refs": [
+    "EX-206",
+    "EX-202",
+    "EX-205"
+  ],
+  "flags": [
+    "over_limit",
+    "monthly_cap_exceeded"
+  ],
+  "reply_to_employee": "Hi Asha,\n\nThank you for submitting your hotel claim for The Strand Hotel, London (3 nights, 14 to 17 February 2026, GBP 795.00). Your folio is attached and the claim was submitted in time.\n\nYour claim has been passed to a manager for a decision. Two things led to this. The London hotel limit is $320 per night, and the nightly rate on your folio converts to more than that. Also, the reimbursable amount would take your total for this calendar month above your monthly limit, so a manager needs to review it before it goes further.\n\nNo action is needed from you at this stage. A finance reviewer will make the final decision once the manager has reviewed the claim.\n\nFinance Operations",
+  "escalate_to": "manager",
+  "escalate_reason": "Would take the employee over the monthly cap of 2500 USD (month-to-date 1980 USD).",
+  "claimed_usd": "1033.50",
+  "steps": [
+    "check 2: no duplicate",
+    "check 3: submitted 13 days after expense date, in time",
+    "check 4: no split purchase",
+    "check 5: documentation complete",
+    "check 6: converted 795.00 GBP to 1033.50 USD",
+    "check 6: hotel 344.50 USD/night, limit 320, 3 nights -> 960",
+    "check 7: 1980 month-to-date + 960 > cap 2500 -> manager"
+  ]
+}

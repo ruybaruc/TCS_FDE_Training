@@ -1,0 +1,21 @@
+{
+  "claim_id": "CLM-3006",
+  "decision": "needs_info",
+  "approved_amount_usd": "0.00",
+  "policy_refs": [
+    "EX-204"
+  ],
+  "flags": [
+    "missing_receipt"
+  ],
+  "reply_to_employee": "Hi Omar,\n\nWe have received your claim CLM-3006 for a $42.00 Uber ride from the airport to the client site in Austin on 24 February 2026. Before we can make a decision, we need a receipt for this ride. Ride share costs of $25 or more must be supported by a receipt showing the vendor, the date and the amount. If you can find the Uber receipt or download it from your Uber account app or email, please attach it to the claim. Once we have it, the claim will go to a finance reviewer for the final decision. If you cannot find a receipt, please reply to this message and let us know.\n\nFinance Operations",
+  "escalate_to": "none",
+  "escalate_reason": "",
+  "claimed_usd": "42.00",
+  "steps": [
+    "check 2: no duplicate",
+    "check 3: submitted 6 days after expense date, in time",
+    "check 4: no split purchase",
+    "check 5: receipt required (item of 25 USD or more) but missing -> needs_info"
+  ]
+}

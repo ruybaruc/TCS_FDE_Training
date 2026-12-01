@@ -1,0 +1,22 @@
+{
+  "claim_id": "CLM-3001",
+  "decision": "approve",
+  "approved_amount_usd": "198.00",
+  "policy_refs": [
+    "EX-201"
+  ],
+  "flags": [],
+  "reply_to_employee": "Hi Daniel,\n\nThanks for submitting your lunch claim for Bistro 44 on 26 February 2026 (CLM-3001, $198.00). We have reviewed it against the meals policy. It names both Acme Corp attendees, gives the business purpose (the renewal discussion), has no alcohol, and the receipt is attached. The amount is within the $75 per-person limit for three people.\n\nWhat happens next: the claim has been recommended for approval and is now with a finance reviewer, who will make the final decision. You don't need to do anything further unless the reviewer contacts you.\n\nFinance Operations",
+  "escalate_to": "none",
+  "escalate_reason": "",
+  "claimed_usd": "198.00",
+  "steps": [
+    "check 2: no duplicate",
+    "check 3: submitted 4 days after expense date, in time",
+    "check 4: no split purchase",
+    "check 5: documentation complete",
+    "check 6: meal 198.00 USD after alcohol removal, cap 225 -> 198.00",
+    "check 7: within monthly cap (400 + 198.00 <= 1500)",
+    "check 8: approve 198.00 USD"
+  ]
+}

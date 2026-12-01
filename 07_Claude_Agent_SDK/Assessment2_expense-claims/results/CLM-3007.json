@@ -1,0 +1,18 @@
+{
+  "claim_id": "CLM-3007",
+  "decision": "reject",
+  "approved_amount_usd": "0.00",
+  "policy_refs": [
+    "EX-205"
+  ],
+  "flags": [
+    "duplicate"
+  ],
+  "reply_to_employee": "Hi Ravi,\n\nWe have reviewed your claim CLM-3007 for the IRCTC train ticket from Pune to Mumbai on 18 February 2026. This claim matches your earlier claim C-9004 (same vendor, expense date and amount), so it cannot be reimbursed a second time. No amount is recommended on this claim.\n\nIf you believe this is a separate trip or charge, please reply to this message with details of the journey and the booking so it can be looked at again. A finance reviewer will make the final decision.\n\nFinance Operations",
+  "escalate_to": "none",
+  "escalate_reason": "",
+  "claimed_usd": "17.40",
+  "steps": [
+    "check 2: duplicate of C-9004 -> reject"
+  ]
+}
