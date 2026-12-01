@@ -1,0 +1,12 @@
+=== SESSION: review of CLM-3002 (process 1) ===  
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+[claude-code:unrecognized_model] {"model":"claude-haiku-5-5","query_source":"sdk"}
+Reviewing CLM-3002 with claude-haiku-5-5 (max 20 turns, $0.50 budget)
+     Invalid API key · Fix external API key
+  == success, 1 turns, $0.0000
+
+Run finished: success  turns=1  cost=$0.0000
+Decision: approve  approved=300.00 USD  escalate_to=none  flags=['alcohol_excluded', 'over_limit']
+
+Summary for the reviewer:
+Invalid API key · Fix external API key

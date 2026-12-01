@@ -1,0 +1,4 @@
+{"ts": "2026-12-01T02:51:50Z", "claim_id": "CLM-3002", "event": "run_result", "subtype": "success", "is_error": true, "num_turns": 1, "cost_usd": 0.0}
+{"ts": "2026-12-01T02:51:55Z", "claim_id": "CLM-3002", "event": "run_result", "subtype": "success", "is_error": true, "num_turns": 1, "cost_usd": 0.0}
+{"ts": "2026-12-01T02:52:01Z", "claim_id": "CLM-3002", "event": "run_result", "subtype": "success", "is_error": true, "num_turns": 1, "cost_usd": 0.0}
+{"ts": "2026-12-01T02:52:10Z", "claim_id": "CLM-3002", "event": "run_result", "subtype": "success", "is_error": true, "num_turns": 1, "cost_usd": 0.0}

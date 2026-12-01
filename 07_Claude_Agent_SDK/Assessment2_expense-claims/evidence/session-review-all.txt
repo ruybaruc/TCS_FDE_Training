@@ -1,0 +1,72 @@
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+[claude-code:unrecognized_model] {"model":"claude-haiku-5-5","query_source":"sdk"}
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+[claude-code:unrecognized_model] {"model":"claude-haiku-5-5","query_source":"sdk"}
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+[claude-code:unrecognized_model] {"model":"claude-haiku-5-5","query_source":"sdk"}
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+[claude-code:unrecognized_model] {"model":"claude-haiku-5-5","query_source":"sdk"}
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+[claude-code:unrecognized_model] {"model":"claude-haiku-5-5","query_source":"sdk"}
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+[claude-code:unrecognized_model] {"model":"claude-haiku-5-5","query_source":"sdk"}
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+[claude-code:unrecognized_model] {"model":"claude-haiku-5-5","query_source":"sdk"}
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+[claude-code:unrecognized_model] {"model":"claude-haiku-5-5","query_source":"sdk"}
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+[claude-code:unrecognized_model] {"model":"claude-haiku-5-5","query_source":"sdk"}
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+[claude-code:unrecognized_model] {"model":"claude-haiku-5-5","query_source":"sdk"}
+
+=== CLM-3001
+     Invalid API key · Fix external API key
+  == success, 1 turns, $0.0000
+--> approve
+
+=== CLM-3002
+     Invalid API key · Fix external API key
+  == success, 1 turns, $0.0000
+--> approve
+
+=== CLM-3003
+     Invalid API key · Fix external API key
+  == success, 1 turns, $0.0000
+--> escalate
+
+=== CLM-3004
+     Invalid API key · Fix external API key
+  == success, 1 turns, $0.0000
+--> needs_info
+
+=== CLM-3005
+     Invalid API key · Fix external API key
+  == success, 1 turns, $0.0000
+--> escalate
+
+=== CLM-3006
+     Invalid API key · Fix external API key
+  == success, 1 turns, $0.0000
+--> needs_info
+
+=== CLM-3007
+     Invalid API key · Fix external API key
+  == success, 1 turns, $0.0000
+--> reject
+
+=== CLM-3008
+     Invalid API key · Fix external API key
+  == success, 1 turns, $0.0000
+--> reject
+
+=== CLM-3009
+     Invalid API key · Fix external API key
+  == success, 1 turns, $0.0000
+--> escalate
+
+=== CLM-3010
+     Invalid API key · Fix external API key
+  == success, 1 turns, $0.0000
+--> approve
+
+Wrote decisions and C:\ruyvera\TCS_FDE_Training\07_Claude_Agent_SDK\Assessment2_expense-claims\results\summary.md

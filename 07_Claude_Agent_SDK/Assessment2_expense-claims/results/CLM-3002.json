@@ -9,7 +9,7 @@
     "alcohol_excluded",
     "over_limit"
   ],
-  "reply_to_employee": "Hi Mei,\n\nWe have reviewed your dinner claim from Trattoria Sole on 27 February 2026 for $412.50. The team dinner for four people is within the business meal limit of $75 per person, but two things reduce the amount. Alcohol is never reimbursable under our meals policy, so the $96.00 of wine and cocktails on the receipt has been removed. The remaining $316.50 is also above the four-person limit of $300.00, so the recommended amount is $300.00.\n\nA finance reviewer will now make the final decision on the claim. No action is needed from you unless they contact you with a question.\n\nFinance Operations",
+  "reply_to_employee": "Hi Mei,\n\nWe have reviewed your claim for the dinner at Trattoria Sole on 27 February 2026. We can approve up to $300.00 of it. The business meal limit is $75 per person, and with four people that comes to $300.00. The alcohol on the receipt ($96.00) cannot be reimbursed, so it has been taken out before the limit was applied. The remaining $316.50 is above the limit, so the claim is reduced to $300.00.\n\nA finance reviewer will now make the final decision on the reduced amount. If you have any questions, reply to this message.\n\nFinance Operations",
   "escalate_to": "none",
   "escalate_reason": "",
   "claimed_usd": "412.50",
